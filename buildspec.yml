@@ -23,3 +23,6 @@ phases:
   post_build:
     commands:
       - echo "terraform $TF_ACTION on $TF_VAR_ENV completed on `date`"
+
+
+      

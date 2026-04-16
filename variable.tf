@@ -3,23 +3,24 @@ variable "region" {
 }
 
 variable "cust_name" {
-  default = "tela"
+  default = "vera"
 }
 variable "env" {
   default = "prod"
 }
 variable "project" {
-  default = "tela"
+  default = "vera"
 }
 variable "repository" {
-  default = "tela-cicd-prereqs"
+  default = "vera-cicd-prereqs"
 }
 variable "owner" {
-  default = "tela"
+  default = "vera"
 }
 variable "deploy_role" {
-  default = "tela-deployment-role"
+  default = "vera-deployment-role"
 }
 variable "devops_account_id" {
-  default = "463886700031"
+  default = "463886600000"
 }
+

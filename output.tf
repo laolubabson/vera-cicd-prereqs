@@ -23,7 +23,10 @@ output "kms_key_arn" {
   description = "kms key arn"
 }
 
+
 output "access_log_bucket_arn" {
   value       = module.cicd.access_log_bucket_arn
   description = "access log bucket arn"
 }
+
+

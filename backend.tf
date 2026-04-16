@@ -13,10 +13,11 @@ terraform {
   backend "s3" {
     encrypt = true
 
-    bucket         = "tela-terraform-remote-state" 
-    dynamodb_table = "tela-terraform-locks"        
+    bucket         = "vera-terraform-remote-state" 
+    dynamodb_table = "vera-terraform-locks"        
     region         = "eu-west-1"
-    key            = "tela-cicd-pre-reqs/terraform.tfstate" 
-    kms_key_id     = "arn:aws:kms:eu-west-1:463886700031:key/536c03f9-bd3b-49d8-b5d4-770de14f7e21"
+    key            = "vera-cicd-pre-reqs/terraform.tfstate" 
+    kms_key_id     = "arn:aws:kms:eu-west-1:463886600000:key/536c03f9-bd3b-49d8-b5d4-770de14f7e21"
   }
 }
+
